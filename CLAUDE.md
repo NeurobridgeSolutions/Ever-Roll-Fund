@@ -22,8 +22,7 @@ These rules apply to every Claude Code session on this repo, for every team memb
 
 ## Facts that must stay accurate
 
-- Grant funding flow: grant money from a foundation or nonprofit is paid directly to the intended recipient the individual is applying for (for example the manufacturer, vehicle modifier, contractor, or service provider), not to the individual patient. State this whenever the funding flow is described.
-- Exception: a small number of programs pay the individual directly under their own process. Funding Finder lists these with a flag saying the funds are paid directly to the individual. Never describe one of these as paid to a manufacturer.
+- Grant funding flow: all grant money from any foundation or nonprofit is paid directly to the manufacturer, never to the individual patient. State this exactly whenever the funding flow is described.
 - Kortlund Natterstad's background: 12+ years in medical device sales, primarily in ENT. That work had no connection to spinal cord injury. Never imply otherwise.
 - Use full names on formal content: Natalia Natterstad (Co-Founder & CEO, NBS) and Kortlund Natterstad (Co-Founder & COO, NBS).
 - NeuroBridge Solutions is a Florida C-Corp based in Fort Myers, FL. Ever Roll Fund is a separate 501(c)(3) nonprofit. Do not blur the two.
